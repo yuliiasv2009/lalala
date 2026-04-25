@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ергономічне розміщення відомостей на веб-сторінці — Свирид Юлія</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════ HEADER ═══════════════ -->
+<header>
+  <h1>Світ Кіно 🎬</h1>
+  <p>Перевір свої знання про найвідоміші фільми, режисерів та кінематограф</p>
+  <div class="student-badge">Свирид Юлія</div>
+</header>
+
+<!-- ═══════════════ MAIN ═══════════════ -->
+<main>
+
+  <!-- ── Що таке ергономіка ── -->
+  <section>
+    <div class="section-title">Про кіно</div>
+    <div class="card">
+      <h2>Кінематограф — сьоме мистецтво</h2>
+      <p>
+        <strong>Кіно</strong> — це вид мистецтва, що поєднує зображення, звук, акторську гру, музику та сценарій. Перший публічний кіносеанс відбувся <strong>28 грудня 1895 року</strong> в Парижі — брати Люм'єр показали свої перші короткометражки у "Гранд Кафе" на бульварі Капуцинів.
+      </p>
+      <br/>
+      <p>
+        Сьогодні кінематограф — це багатомільярдна індустрія. Щороку виходять тисячі фільмів різних жанрів: трилери, драми, комедії, фантастика, анімація та документальне кіно.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">Жанри кіно</div>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="rule-icon">😱</div>
+        <h3>Трилер / Жахи</h3>
+        <p>Тримає глядача в напрузі від початку до кінця. Класика: "Психо", "Мовчання ягнят", "Воно".</p>
+      </div>
+      <div class="rule-card">
+        <div class="rule-icon">🚀</div>
+        <h3>Наукова фантастика</h3>
+        <p>Досліджує майбутнє, технології та космос. Шедеври: "Інтерстеллар", "Матриця", "Аватар".</p>
+      </div>
+      <div class="rule-card">
+        <div class="rule-icon">❤️</div>
+        <h3>Мелодрама</h3>
+        <p>Історії кохання та людських стосунків. Улюблені: "Титанік", "Записник", "Ла-Ла Ленд".</p>
+      </div>
+      <div class="rule-card">
+        <div class="rule-icon">😂</div>
+        <h3>Комедія</h3>
+        <p>Піднімає настрій і змушує сміятися. Хіти: "Один вдома", "Маска", "Великий Лебовскі".</p>
+      </div>
+      <div class="rule-card">
+        <div class="rule-icon">🦸</div>
+        <h3>Супергероїка</h3>
+        <p>Всесвіт Marvel та DC захопив мільярди глядачів. Від "Залізної людини" до "Месників".</p>
+      </div>
+      <div class="rule-card">
+        <div class="rule-icon">🎭</div>
+        <h3>Драма</h3>
+        <p>Глибокі людські історії. Оскароносці: "Форрест Гамп", "Зелена миля", "1+1".</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">Цікаві факти</div>
+    <div class="card">
+      <h2>Факти про світ кіно</h2>
+      <p>
+        Найдорожчий фільм в історії — <strong>"Пірати Карибського моря: На дивних берегах"</strong> (2011) з бюджетом понад $410 млн. Найкасовіший фільм усіх часів — <strong>"Аватар"</strong> Джеймса Кемерона з касовими зборами понад $2,9 млрд. Фільм <strong>"Психо"</strong> (1960) Альфреда Гічкока був першим, де показали туалет на екрані — це було скандалом на той час.
+      </p>
+    </div>
+  </section>
+
+  <!-- ════════════ QUIZ (HTML Quiz Generator v1 template) ════════════ -->
+  <section id="quiz-section">
+    <div class="section-title">Тест</div>
+
+    <style>
+    #quiz_container{max-width:700px;margin:0 auto;}
+    #quiz_container *{box-sizing:border-box;}
+    #timer_div{background:#1c2035;border:1px solid rgba(91,141,238,0.3);border-radius:10px;padding:8px 18px;display:inline-block;font-family:'Unbounded',sans-serif;font-size:0.85rem;color:#5b8dee;margin-bottom:16px;}
+    #question_div{background:#1c2035;border:1px solid rgba(91,141,238,0.2);border-radius:16px;padding:28px;margin-bottom:14px;}
+    #question_div p{font-size:1.05rem;font-weight:600;color:#e8ecf4;margin:0 0 20px;}
+    .option_div{background:#151828;border:1px solid rgba(91,141,238,0.18);border-radius:12px;padding:13px 18px;margin-bottom:10px;cursor:pointer;color:#e8ecf4;font-size:0.95rem;transition:all 0.2s;}
+    .option_div:hover{border-color:#5b8dee;background:rgba(91,141,238,0.08);}
+    .option_div input[type=radio]{margin-right:10px;accent-color:#5b8dee;}
+    #next_button{background:linear-gradient(135deg,#5b8dee,#a78bfa);color:#fff;border:none;padding:13px 32px;border-radius:12px;font-family:'Unbounded',sans-serif;font-size:0.75rem;font-weight:700;cursor:pointer;margin-top:10px;letter-spacing:0.04em;transition:opacity 0.2s;}
+    #next_button:hover{opacity:0.88;}
+    #score_div{background:#1c2035;border:1px solid rgba(91,141,238,0.3);border-radius:16px;padding:30px;text-align:center;display:none;}
+    #score_div h3{font-family:'Unbounded',sans-serif;font-size:1.4rem;color:#e8ecf4;margin-bottom:10px;}
+    #score_div p{color:#8892a4;font-size:1rem;}
+    #score_div span{font-family:'Unbounded',sans-serif;font-size:3rem;font-weight:900;background:linear-gradient(135deg,#5b8dee,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block;margin:10px 0;}
+    #restart_btn{margin-top:18px;background:#151828;color:#5b8dee;border:1px solid rgba(91,141,238,0.3);padding:12px 28px;border-radius:12px;font-family:'Unbounded',sans-serif;font-size:0.75rem;cursor:pointer;transition:all 0.2s;}
+    #restart_btn:hover{background:#1c2035;border-color:#5b8dee;}
+    .correct_answer{border-color:#34d399 !important;background:rgba(52,211,153,0.1) !important;color:#34d399 !important;}
+    .wrong_answer{border-color:#f87171 !important;background:rgba(248,113,113,0.1) !important;color:#f87171 !important;}
+    #credit_div{text-align:center;margin-top:12px;font-size:0.75rem;color:#8892a4;}
+    #credit_div a{color:#5b8dee;text-decoration:none;}
+    </style>
+
+    <div id="quiz_container">
+      <div id="timer_div">⏱ Час: <span id="timer_val">30</span> сек.</div>
+      <div id="question_div">
+        <p id="question_p"></p>
+        <div id="options_div"></div>
+      </div>
+      <button id="next_button" onclick="nextQ()">Наступне питання →</button>
+      <div id="score_div">
+        <h3>🎉 Тест завершено!</h3>
+        <span id="final_score"></span>
+        <p id="final_msg"></p>
+        <button id="restart_btn" onclick="initQuiz()">Пройти ще раз</button>
+      </div>
+      <div id="credit_div">Тест створено за допомогою <a href="https://www.htmlcodegenerator-tools.com/2019/10/html-javascript-quiz-generator-score-timer.html" target="_blank">HTML Quiz Generator</a></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <p>Свирид Юлія</p>
+</footer>
+
+<script>
+// ── Quiz data ──
+var quizData = [
+  {q:"Хто зрежисував фільм «Титанік» (1997)?",
+   opts:["Стівен Спілберг","Джеймс Кемерон","Кристофер Нолан","Квентін Тарантіно"],
+   ans:1},
+  {q:"У якому році відбувся перший публічний кіносеанс братів Люм'єр?",
+   opts:["1885","1890","1895","1901"],
+   ans:2},
+  {q:"Яка студія створила всесвіт Marvel (MCU)?",
+   opts:["Warner Bros","Sony Pictures","Disney / Marvel Studios","Universal Pictures"],
+   ans:2},
+  {q:"Як звати головного героя фільму «Форрест Гамп»?",
+   opts:["Форрест Гамп","Джек Доусон","Тоні Старк","Джон Уік"],
+   ans:0},
+  {q:"Який фільм отримав найбільше «Оскарів» в історії — 11 нагород?",
+   opts:["Аватар","Титанік / Бен-Гур / Повернення короля (по 11)","Гравітація","Інтерстеллар"],
+   ans:1},
+  {q:"Хто зіграв Джокера у фільмі «Темний лицар» (2008)?",
+   opts:["Хоакін Фенікс","Джек Ніколсон","Гіт Леджер","Джаред Лето"],
+   ans:2},
+  {q:"У якій країні знаходиться Голлівуд?",
+   opts:["Велика Британія","Франція","Канада","США"],
+   ans:3},
+  {q:"Який фільм Кристофера Нолана розповідає про людину без короткочасної пам'яті?",
+   opts:["Початок","Слідство","Мементо","Темний лицар"],
+   ans:2},
+  {q:"Як називається міжнародна кінопремія, яку вручають у США щороку?",
+   opts:["Золота пальмова гілка","BAFTA","Оскар","Золотий глобус"],
+   ans:2},
+  {q:"У фільмі «Лев'яча частка» (1+1) де відбувається дія?",
+   opts:["Іспанія","Велика Британія","США","Франція"],
+   ans:3}
+];
+
+// ── State ──
+var current=0, score=0, timerVal=30, timerInt=null, answered=false;
+
+function initQuiz(){
+  current=0; score=0; answered=false;
+  document.getElementById('score_div').style.display='none';
+  document.getElementById('question_div').style.display='block';
+  document.getElementById('next_button').style.display='inline-block';
+  loadQuestion();
+}
+
+function loadQuestion(){
+  answered=false;
+  clearInterval(timerInt);
+  timerVal=30;
+  document.getElementById('timer_val').textContent=timerVal;
+  document.getElementById('timer_div').style.color='#5b8dee';
+
+  var d=quizData[current];
+  document.getElementById('question_p').textContent=(current+1)+'. '+d.q;
+
+  var html='';
+  for(var i=0;i<d.opts.length;i++){
+    html+='<div class="option_div" id="opt'+i+'" onclick="selectOpt('+i+')">'
+         +'<input type="radio" name="opt" id="r'+i+'"> '+d.opts[i]+'</div>';
+  }
+  document.getElementById('options_div').innerHTML=html;
+  document.getElementById('next_button').disabled=true;
+  document.getElementById('next_button').style.opacity='0.4';
+
+  timerInt=setInterval(function(){
+    timerVal--;
+    document.getElementById('timer_val').textContent=timerVal;
+    if(timerVal<=10) document.getElementById('timer_div').style.color='#f87171';
+    if(timerVal<=0){
+      clearInterval(timerInt);
+      if(!answered) forceReveal();
+    }
+  },1000);
+}
+
+function selectOpt(i){
+  if(answered) return;
+  answered=true;
+  clearInterval(timerInt);
+  document.getElementById('r'+i).checked=true;
+
+  var correct=quizData[current].ans;
+  if(i===correct){
+    document.getElementById('opt'+i).classList.add('correct_answer');
+    score++;
+  } else {
+    document.getElementById('opt'+i).classList.add('wrong_answer');
+    document.getElementById('opt'+correct).classList.add('correct_answer');
+  }
+  for(var k=0;k<quizData[current].opts.length;k++){
+    document.getElementById('opt'+k).onclick=null;
+  }
+  document.getElementById('next_button').disabled=false;
+  document.getElementById('next_button').style.opacity='1';
+}
+
+function forceReveal(){
+  answered=true;
+  var correct=quizData[current].ans;
+  document.getElementById('opt'+correct).classList.add('correct_answer');
+  for(var k=0;k<quizData[current].opts.length;k++){
+    document.getElementById('opt'+k).onclick=null;
+  }
+  document.getElementById('next_button').disabled=false;
+  document.getElementById('next_button').style.opacity='1';
+}
+
+function nextQ(){
+  current++;
+  if(current<quizData.length){
+    loadQuestion();
+  } else {
+    showResult();
+  }
+}
+
+function showResult(){
+  clearInterval(timerInt);
+  document.getElementById('question_div').style.display='none';
+  document.getElementById('next_button').style.display='none';
+  document.getElementById('timer_div').style.display='none';
+  document.getElementById('score_div').style.display='block';
+
+  var pct=Math.round(score/quizData.length*100);
+  document.getElementById('final_score').textContent=score+' / '+quizData.length;
+
+  var msg='';
+  if(pct===100) msg='🏆 Відмінно! Ти чудово засвоїла тему!';
+  else if(pct>=70) msg='👍 Добре! Є кілька моментів, які варто повторити.';
+  else if(pct>=50) msg='📚 Непогано, але матеріал варто повторити ще раз.';
+  else msg='📖 Рекомендуємо перечитати теорію і спробувати знову.';
+  document.getElementById('final_msg').textContent=msg;
+}
+
+initQuiz();
+</script>
+
+</body>
+</html>
